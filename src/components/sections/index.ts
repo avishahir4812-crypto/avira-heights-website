@@ -1,0 +1,9 @@
+export { default as AviraIntro } from "./AviraIntro";
+export { default as Philosophy } from "./Philosophy";
+export { default as Residences } from "./Residences";
+export { default as Architecture } from "./Architecture";
+export { default as Amenities } from "./Amenities";
+export { default as Location } from "./Location";
+export { default as Interlude } from "./Interlude";
+export { default as Gallery } from "./Gallery";
+export { default as Enquiry } from "./Enquiry";
